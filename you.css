@@ -1,0 +1,122 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background: radial-gradient(circle at top, #1a1a1a 0%, #0a0a0a 100%);
+  color: #f3f4f6;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 0;
+}
+
+.my {
+  text-align: center;
+  margin: 0;
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  background-color: #1a1a1a;
+  z-index: 100;
+}
+
+.my h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 42px;
+  font-weight: 800;
+  color: #3b82f6;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px #3b82f6, 0 0 15px #3bb6f6;
+  margin: 0;
+}
+
+.my::after {
+  content: '';
+  display: block;
+  width: 120px;
+  height: 3px;
+  background: #3b82f6;
+  margin: 8px auto 0 auto;
+  border-radius: 2px;
+  box-shadow: 0 0 10px #3b82f6;
+}
+
+.box {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+  margin-top: 1rem;
+}
+
+.box1, .box2, .box3 {
+  width: 220px;
+  height: 320px;
+  border-radius: 20px;
+  background-color: #ffffff;
+  color: #f3f4f6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  box-shadow: 0 6px 20px #3b82f64d;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.box1:hover, .box2:hover, .box3:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 25px #3b82f680;
+}
+
+.box1::before, .box2::before, .box3::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  border: 2px solid transparent;
+  transition: all 0.4s ease;
+}
+
+.box1:hover::before, .box2:hover::before, .box3:hover::before {
+  border-color: #3b82f6;
+  box-shadow: 0 0 15px #3b82f6;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #3b82f6;
+  margin-bottom: 5px;
+  text-align: center;
+  text-shadow: 1px 1px 5px #000000b3;
+}
+
+.box1 p, .box2 p {
+  color: #000000;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 5px;
+  line-height: 1.5;
+}
+
+.box1 a, .box2 a, .box3 a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+  padding: 20px;
+  position: relative;
+  z-index: 1;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.box a:hover h2 {
+  text-shadow: 0 0 10px #3b82f6, 0 0 20px #3b82f6;
+}
